@@ -17,6 +17,9 @@ import { WalletButton } from "./components/WalletButton";
 import { VoiceTrail } from "./components/VoiceTrail";
 import { AddressLink, Panel } from "./components/primitives";
 
+/** The step-by-step explainer of this POC and of the Intuition.box governance it leads to. */
+const EXPLAINER_URL = "https://explainer.dao.intuition.box";
+
 type TabId = "proposals" | "delegations" | "paper" | "how";
 
 const TABS: Array<{ id: TabId; label: string }> = [
@@ -188,6 +191,11 @@ export function App() {
       <footer className="footer">
         <span>Intuition testnet · chain 13579</span>
         <span>
+          <a className="link" href={EXPLAINER_URL} target="_blank" rel="noreferrer">
+            explainer
+          </a>
+        </span>
+        <span>
           enforcer <AddressLink address={config.enforcer} />
         </span>
         <span>
@@ -207,15 +215,23 @@ export function App() {
   );
 }
 
-/** The title, and one sentence saying what the page is. Nothing else lives here now. */
+/** The title, one sentence saying what the page is, and a pointer to the explainer. */
 function Masthead() {
   return (
     <header className="masthead">
       <h1>Voting authority scoped by a graph</h1>
-      <p>
-        A three-level ERC-7710 delegation chain whose scope is resolved by traversing the Intuition graph.
-        Add an edge and every delegation above it widens — no redeploy, no new signature.
-      </p>
+      <div>
+        <p>
+          A three-level ERC-7710 delegation chain whose scope is resolved by traversing the Intuition graph.
+          Add an edge and every delegation above it widens — no redeploy, no new signature.
+        </p>
+        <p className="masthead-explainer">
+          New to liquid voting?{" "}
+          <a className="link" href={EXPLAINER_URL} target="_blank" rel="noreferrer">
+            Read the step-by-step explainer
+          </a>
+        </p>
+      </div>
     </header>
   );
 }

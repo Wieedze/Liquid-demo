@@ -11,6 +11,10 @@ contract redeployed and no signature reissued.
 Built as a proof of concept for the Intuition Box DAO bounty (Mission 10), live on
 Intuition testnet.
 
+New to liquid voting? The [step-by-step explainer](https://explainer.dao.intuition.box) walks
+through it, decodes one real vote cast with this app, and shows where Intuition.box governance
+goes next.
+
 ## How it works
 
 Each delegation is an [ERC-7710](https://eips.ethereum.org/EIPS/eip-7710) delegation

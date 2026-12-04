@@ -119,6 +119,11 @@ body {
   line-height: 1.5;
 }
 
+.masthead .masthead-explainer {
+  margin-top: var(--s3);
+  font-size: var(--t-md);
+}
+
 @media (max-width: 1000px) {
   .shell {
     padding: 40px 20px var(--s8);
